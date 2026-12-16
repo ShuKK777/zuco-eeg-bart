@@ -1,0 +1,71 @@
+{
+  "upstream": "01582402809aa4fd8079dfb397faf04babc5d9e8",
+  "bart": "facebook/bart-large@cb48c1365bd826bd521f650dc2e0940aee54720c",
+  "seed": 312,
+  "epochs": 30,
+  "batch": 32,
+  "lr": 2e-05,
+  "momentum": 0.9,
+  "step_size": 30,
+  "gamma": 0.1,
+  "eeg": "ZuCo 1.0 GD, 8 bands x 105, per-word sample std, no fitted scaler",
+  "text_split": "NFKD ASCII alphanumeric lower, grouped across tasks, seeded 80/10/10 by key",
+  "subject_dev": [
+    "ZMG"
+  ],
+  "subject_test": [
+    "ZDN",
+    "ZPH",
+    "ZKW"
+  ],
+  "selection": "lowest validation mean per-sentence token cross entropy, first on ties",
+  "max_target": 56,
+  "eval_batch": 16,
+  "generation": {
+    "max_length": 56,
+    "num_beams": 5,
+    "do_sample": true,
+    "top_k": 50,
+    "top_p": 1.0,
+    "temperature": 1.0,
+    "early_stopping": true,
+    "repetition_penalty": 5.0,
+    "no_repeat_ngram_size": 2,
+    "forced_bos_token_id": 0,
+    "forced_eos_token_id": 2
+  },
+  "controls": [
+    "real",
+    "shuffled",
+    "zero",
+    "noise"
+  ],
+  "shuffle": "within subject x task, bijective different normalized text, donor mask",
+  "primary": "by_text paired difference of (real minus length-matched EEG swap), align vs clip; ROUGE-L and BERTScore F1. Also require positive real changes.",
+  "robustness": "mean seeds within subject, sample SD across subjects; report seed effects and by_subject separately.",
+  "semantic_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+  "seeds": [
+    312,
+    313,
+    314
+  ],
+  "arms": {
+    "base": {
+      "clip": null,
+      "align": 0
+    },
+    "clip": {
+      "clip": 1.0,
+      "align": 0
+    },
+    "align": {
+      "clip": 1.0,
+      "align": 0.1
+    },
+    "placebo": {
+      "clip": 1.0,
+      "align": 0.1
+    }
+  },
+  "tau": 0.07
+}

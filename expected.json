@@ -1,0 +1,49 @@
+{
+  "presentations": 12854,
+  "invalid_GD_words": 129,
+  "excluded_presentations": 92,
+  "kept": 12762,
+  "keys": 1037,
+  "max_input": 57,
+  "targets_over_56": 442,
+  "by_text": {
+    "dev": {
+      "presentations": 1269,
+      "subjects": 12,
+      "texts": 103,
+      "words": 14455
+    },
+    "test": {
+      "presentations": 1306,
+      "subjects": 12,
+      "texts": 105,
+      "words": 14967
+    },
+    "train": {
+      "presentations": 10187,
+      "subjects": 12,
+      "texts": 829,
+      "words": 125461
+    }
+  },
+  "by_subject": {
+    "dev": {
+      "presentations": 1095,
+      "subjects": 1,
+      "texts": 1028,
+      "words": 12549
+    },
+    "test": {
+      "presentations": 3073,
+      "subjects": 3,
+      "texts": 1037,
+      "words": 36049
+    },
+    "train": {
+      "presentations": 8594,
+      "subjects": 8,
+      "texts": 1037,
+      "words": 106285
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "datasets/full_v1/processed/words.csv": "fe3c8349ef4ac1def9d96f1be29c127f791e64cf477c837a3320fe28fdd64b06",
+  "datasets/full_v1/processed/sentences.csv": "cce689e3cb4c5c856c6f049e836096d7aaf1467661bc2e0a1346d6e11ddf8ca9",
+  "experiments_ext/features/fine_eeg/zuco1/fine_et.csv": "2b9594932615d5b0238311e74ef7aa90d32193c12b51d773a7ba4295925ff8c0",
+  "experiments_ext/features/fine_eeg/zuco1/eeg_GD.npy": "8c2e548650c88ba5c44dd2ca8835b76d9c1db647c0d524f4562fd01042577054",
+  "experiments_ext/features/fine_eeg/zuco1/valid_masks.npz": "fb5da20285fa14a39e53317d10074cb568c2783da7c9a6b5414daa1bbbf34417",
+  "bart_zuco1_20261216/protocol.json": "81dd6f427dff18452ee061b319138821692b62a8ba17fe9f807d460702164bd4",
+  "bart_zuco1_20261216/upstream/model_decoding.py": "7efd0bc2b00df06000f22a6b2cdb4507b0cda13295b8f55fd2600b127ee28ba2",
+  "bart_zuco1_20261216/prepared/manifest.csv": "4d26e08e6641bbc01ec41de12d87b2704bd4ffca0bf17f2a5f3fd9a012b96926"
+}
